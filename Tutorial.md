@@ -27,9 +27,10 @@ You can define functions with a quote followed by the name of the function prepe
 Non-function variables and local variables are usually frowned upon in other concatenative languages, but they are available in conk:
 
 ```
-> 5 /a
-Error: Expected a quote, received a number
+> [5 9 +] /b # function definition, must be a quote
 []
+> b
+[14]
 > 5 :a
 []
 > a
