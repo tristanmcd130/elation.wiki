@@ -17,7 +17,7 @@ The stack is shown in brackets after each line is run. Aside from numbers, other
 You can define functions with a quote followed by the name of the function prepended with a backslash:
 
 ```
-> ["Hello world!" println] /hello
+> ["Hello world!" println] \hello
 []
 > hello
 "Hello world!"
@@ -27,7 +27,7 @@ You can define functions with a quote followed by the name of the function prepe
 Non-function variables and local variables are usually frowned upon in other concatenative languages, but they are available in conk:
 
 ```
-> [5 9 +] /b # function definition, must be a quote
+> [5 9 +] \b # function definition, must be a quote
 []
 > b
 [14]
@@ -35,7 +35,7 @@ Non-function variables and local variables are usually frowned upon in other con
 []
 > a
 [5]
-> [:name "Hello " name + println] /say_hello
+> [:name "Hello " name + println] \say_hello
 []
 > "Tristan" say_hello
 Hello Tristan
