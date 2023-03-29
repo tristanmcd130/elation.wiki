@@ -41,3 +41,6 @@ Non-function variables and local variables are usually frowned upon in other con
 Hello Tristan
 []
 ```
+
+Here's the solution to [problem 1 of Project Euler](https://projecteuler.net/problem=1):
+`999 iota [[3 % 0 =] [5 % 0 =] bi or] filter sum`
