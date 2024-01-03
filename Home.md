@@ -1,1 +1,1 @@
-Welcome to the conk wiki!
+Welcome to the Elation wiki!
